@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base-python:3.14-alpine3.25
+ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base-python:3.14-alpine3.25-2026.12.0
 
 # renovate: datasource=pypi depName=PyYAML
 ARG PYYAML_VERSION=6.0.5
@@ -16,7 +16,7 @@ COPY LICENSE THIRD_PARTY_NOTICES.md /usr/share/licenses/git-exporter/
 # Git does not keep the executable bit when files are uploaded through the GitHub API.
 RUN find /etc/s6-overlay/s6-rc.d -type f \( -name run -o -name finish \) -exec chmod a+x {} +
 
-ARG BUILD_VERSION=2.0.0-beta.3
+ARG BUILD_VERSION=2.0.0-beta.4
 RUN mkdir -p /etc/git-exporter && echo "${BUILD_VERSION}" >/etc/git-exporter/version
 LABEL io.hass.version="${BUILD_VERSION}" \
     io.hass.type="addon" \

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.0-beta.4
+
+- Rebuild on the personal Home Assistant base release 2026.12.0, using Alpine 3.25 on all five supported architectures.
+- Keep existing application configuration and architecture support unchanged.
+
 ## 2.0.0-beta.3
 
 - Use the personal Home Assistant base release 2026.11.0 on all supported architectures.
